@@ -1,3 +1,8 @@
+"""Các hàm đọc dữ liệu gốc, ép kiểu và đánh dấu giá trị giữ chỗ cho dữ liệu CQI.
+
+Mọi hàm đều trả về một DataFrame mới và không chỉnh sửa trực tiếp DataFrame đầu vào.
+"""
+
 import pandas as pd
 
 from src.config import RAW, SCORE_COLS

@@ -4,8 +4,8 @@
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Dựng khung notebook 3.1; code đọc và kiểm tra dữ liệu; góp ý, kiểm tra nội dung và tài liệu tham khảo.
-- **Đã dùng / sửa thế nào:** Dùng khung và code gợi ý; tự chạy lại, đối chiếu số liệu; tự chọn và viết lại các kết luận.
+- **Hỏi gì:** Dựng khung notebook 3.1 theo cấu trúc homework/lab; code đọc dữ liệu, MD5, bảng nhóm cột, bảng quần thể/giai đoạn/độ phủ; góp ý nội dung Subject, License, Collection method; kiểm tra tài liệu tham khảo.
+- **Đã dùng / sửa thế nào:** Dùng khung và code gợi ý, tự chạy lại và đối chiếu số liệu với dữ liệu; tự chọn và viết lại các kết luận; sửa số lô 1.338 → 1.339 sau khi kiểm tra REC_ID.
 
 ## 02–07/11/2026 — Khảo sát categorical columns và chuẩn hóa nhãn
 
@@ -115,9 +115,9 @@
 ## 22/11/2026 — Sửa notebook 01 theo review
 
 - **Người dùng:** Ngọc Hoàng
-- **Công cụ:** Claude, Claude Code
-- **Hỏi gì:** Review notebook 01 theo đề và checklist; sửa lỗi và chỉnh hình thức.
-- **Đã dùng / sửa thế nào:** Claude Code sửa lỗi số liệu, bỏ nội dung lặp, thêm đường xu hướng scatter, đổi imputer ở notebook 03; câu chữ nhận xét của thành viên giữ nguyên. Tự duyệt thay đổi trước khi push.
+- **Công cụ:** Claude (review đối chiếu đề, Notion, lab), Claude Code (thực hiện)
+- **Hỏi gì:** Rà notebook 01 theo đề và checklist Notion; sửa lỗi số liệu, bỏ nội dung lặp, bổ sung đường xu hướng scatter, thống nhất hình thức.
+- **Đã dùng / sửa thế nào:** Claude Code sửa lỗi sự thật, bỏ nội dung lặp, thêm đường xu hướng scatter và sửa các con số trong nhận xét cho khớp output; câu chữ nhận xét của thành viên giữ nguyên. Đổi imputer cột phân loại ở 03_ml_question.ipynb sang "unknown" cho khớp kế hoạch EDA. Ngọc Hoàng duyệt bảng thay đổi trước khi push.
 
 ## Tuần 2–3 — Q6 — Đối chiếu mean và median z-score
 
@@ -126,26 +126,26 @@
 - **Hỏi gì:** Hãy giữ nguyên mẫu và tham số z-score, thay mean bằng median khi tổng hợp theo châu lục, rồi tính lại spread và thứ hạng. Lập bảng so sánh hai cách, chỉ rõ thuộc tính đổi hạng và các trường hợp đồng hạng cho tôi. Kiểm tra median điểm gốc của ba thuộc tính sát trần để xác định vì sao spread median bằng 0, khác với phép chỉ bỏ ba cột.
 - **Đã dùng / sửa thế nào:** Bổ sung bảng đối chiếu spread, hạng và thay đổi hạng giữa mean và median z-score. Dùng cùng mẫu và cùng tham số chuẩn hóa để so sánh; kiểm tra median điểm gốc của ba thuộc tính sát trần và xác định phép bỏ cột không làm thay đổi spread của sáu thuộc tính còn lại.
 
-## 24/11/2026 — Q1 — Góp ý nhận xét kết quả
+## 24/11/2026 — Q1 — Viết nhận xét kết quả
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Review, góp ý bản nháp nhận xét Q1.
-- **Đã dùng / sửa thế nào:** Tự viết nhận xét, tự quyết định nội dung và đối chiếu số liệu với output.
+- **Hỏi gì:** Góp ý bản nháp các ô nhận xét của `02_analysis_q1.ipynb`: so sánh thô và có kiểm soát châu lục, CI bootstrap và Cohen's d, trả lời Q1, ý nghĩa thực tế, điều bất ngờ, hạn chế.
+- **Đã dùng / sửa thế nào:** Tự viết nhận xét từ bảng và biểu đồ đã lưu; dùng góp ý về cách diễn đạt (tách "không đủ bằng chứng" khỏi "không khác", không đọc ước lượng sau kiểm soát là "natural vẫn cao hơn"). Mọi con số được đối chiếu lại với output notebook.
 
-## 24/11/2026 — Q2 — Góp ý nhận xét mô hình ML
+## 24/11/2026 — Q2 — Viết nhận xét mô hình ML
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Review, góp ý bản nháp nhận xét Q2.
-- **Đã dùng / sửa thế nào:** Tự viết nhận xét, tự quyết định nội dung; lựa chọn mô hình chỉ dựa trên CV.
+- **Hỏi gì:** Góp ý bản nháp các ô nhận xét của `03_ml_question.ipynb`: bảng rò rỉ theo mốc T, lý do chọn metric, kết quả tinh chỉnh trên CV, kết quả test so với baseline, phân tích lỗi và permutation importance.
+- **Đã dùng / sửa thế nào:** Tự viết nhận xét từ output; dùng góp ý để tách kết luận với giả thuyết chưa kiểm chứng và nêu rõ khi CI chứa 0. Lựa chọn mô hình vẫn chỉ dựa trên CV, không đổi theo kết quả test.
 
 ## 24/11/2026 — Rà soát nhận xét Q1, Q2
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Kiểm tra số liệu và tính nhất quán của nhận xét Q1, Q2.
-- **Đã dùng / sửa thế nào:** Tự xem lại từng điểm được chỉ ra rồi quyết định sửa.
+- **Hỏi gì:** Rà toàn bộ nhận xét Q1, Q2: kiểm tra các con số so với output và tìm chỗ lập luận chưa nhất quán.
+- **Đã dùng / sửa thế nào:** Nhận được danh sách lỗi nội dung (REC_ID cần xếp vào rò rỉ target, lý giải sai vì sao CI sau kiểm soát rộng hơn ở Q1) và các chỉnh câu chữ nhỏ. Tự xem lại từng điểm trước khi sửa; ý "sơ chế khô tiết kiệm nước" bị bỏ vì chưa có nguồn trích dẫn.
 
 ## 25/11/2026 — Q5 — Trực quan hóa Spearman và CI 95%
 
@@ -203,10 +203,9 @@
 - **Hỏi gì:** Rà toàn bộ repo theo đề trước khi nộp; điền mục Key findings của README từ notebook 04; khôi phục các mục LLM_USAGE bị mất khi merge.
 - **Đã dùng / sửa thế nào:** Claude Code viết nháp 5 ý Key findings trong README, số liệu chép từ notebook 04 và các notebook 02, 03; tự đối chiếu lại trước khi merge PR #21. Khôi phục từ lịch sử git mục 26/11 của Tùng Hiếu và mục notebook 04 của Đức Thịnh (mất khi merge), phục hồi câu mô tả Codex viết nháp ở mục 06/11 và 08/11, và thống nhất các mục 05–08/11 theo khuôn bốn dòng.
 
-
 ## 29/11/2026 — Reflection và thiết kế notebook Q3–Q6
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude Code
-- **Hỏi gì:** Thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
-- **Đã dùng / sửa thế nào:** Đổi định dạng Q3–Q6; tự đọc lại và quyết định nội dung giữ lại.
+- **Hỏi gì:** Viết phần reflection cá nhân từ các ý tự nêu; thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
+- **Đã dùng / sửa thế nào:** Claude Code diễn đạt reflection thành đoạn văn và bổ sung một số ý (ví dụ `Moisture = 0`, tiêu chí của một câu hỏi tốt); đổi định dạng Q3–Q6, không sửa ô code; tự đọc lại và quyết định nội dung giữ lại.

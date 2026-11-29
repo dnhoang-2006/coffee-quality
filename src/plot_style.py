@@ -1,3 +1,17 @@
+"""Style chung cho hình xuất slide và notebook 04.
+
+Chỉ dùng cho hình trên slide và trong ``notebooks/04_summary.ipynb``; không áp
+dụng lại cho các biểu đồ trong các notebook 02 đã merge.
+
+Cách dùng::
+
+    from src.plot_style import apply_style
+    apply_style()
+    fig, ax = plt.subplots()
+    ...
+    fig.savefig("q3_forest.png", dpi=200)
+"""
+
 import matplotlib.pyplot as plt
 
 
