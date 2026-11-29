@@ -47,7 +47,7 @@ Trang Kaggle của dataset có 7 notebook công khai. Phân tích chi tiết t�
 | 6 | [Py \| EDA - Data dispersion](https://www.kaggle.com/code/mlippo/py-eda-data-dispersion) (mlippo) | Phân phối và mean các thuộc tính cảm quan theo giống và phương pháp sơ chế |
 | 7 | [Processing Methods by Country and Continent](https://www.kaggle.com/code/adampq/processing-methods-by-country-and-continent) (RealDealAdamP) | Scatter plot cho biết phương pháp sơ chế nào xuất hiện ở quốc gia / châu lục nào |
 
-**Câu hỏi của nhóm khác ở đâu:**
+**Vị trí câu hỏi của các nhóm khác:**
 - **Biến chất lượng:** các notebook trên phân tích từng điểm cảm quan riêng lẻ (`Flavor`, `Aroma`, `Sweetness`…); nhóm dùng biến tổng hợp `total_9`.
 - **Dữ liệu ngoài (Q5):** không notebook nào nối thêm nguồn ngoài; nhóm nối sản lượng FAOSTAT theo quốc gia–năm.
 - **So sánh có kiểm soát và độ bền (Q1, Q3, Q4, Q6):** các notebook dừng ở mean / median mô tả theo nhóm; nhóm so sánh trong cùng châu lục, kiểm soát cơ cấu quốc gia theo năm, báo CI 95% bằng bootstrap và kiểm tra kết luận khi đổi cách làm sạch.
@@ -90,7 +90,7 @@ Bảng ước lượng, biểu đồ tổng hợp, Limitations và Future work: 
 ## How to run
 ### 1. Yêu cầu
 - Miniconda hoặc Anaconda, Git.
-- Khuyến nghị chạy trên Linux/WSL Ubuntu (như tài liệu giảng viên thực hành cung cấp). 
+- Khuyến nghị chạy trên Linux/WSL Ubuntu (theo tài liệu hướng dẫn của giảng viên thực hành). 
 
 ### 2. Clone repo
 ```bash

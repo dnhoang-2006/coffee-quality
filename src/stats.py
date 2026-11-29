@@ -1,18 +1,3 @@
-"""Hàm thống kê dùng chung cho cả nhóm (tiêu chí D5: định lượng bất định).
-
-- ``bootstrap_diff(a, b, stat)``: chênh lệch ``stat(a) - stat(b)`` giữa hai nhóm
-  kèm CI 95%, vector hoá hoàn toàn bằng fancy indexing (Q1, Q3).
-- ``bootstrap_ci(data, stat_fn)``: CI 95% cho một thống kê **bất kỳ** tính trên
-  các dòng của ``data``, có tuỳ chọn lấy mẫu lại theo tầng (Q4: độ dốc xu hướng,
-  lấy mẫu lại trong từng năm; Q5: hệ số tương quan Spearman giữa các quốc gia).
-- ``cohens_d(a, b)``: độ lớn hiệu ứng (effect size) chuẩn hoá theo độ lệch chuẩn gộp.
-
-Quy ước chung:
-- Giá trị thiếu (NaN) trong ``a``/``b`` bị bỏ trước khi tính.
-- Hàm trả về ``(giá_trị_quan_sát, np.array([ci_thấp, ci_cao]))``.
-- ``seed`` mặc định lấy từ ``config.RANDOM_STATE`` để kết quả tái lập được.
-"""
-
 import numpy as np
 import pandas as pd
 

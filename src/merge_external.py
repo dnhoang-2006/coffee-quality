@@ -1,5 +1,3 @@
-"""Load FAOSTAT production and audit its country–harvest year join with CQI."""
-
 import pandas as pd
 
 from .labels import normalize_labels

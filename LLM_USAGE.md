@@ -4,8 +4,8 @@
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Dựng khung notebook 3.1 theo cấu trúc homework/lab; code đọc dữ liệu, MD5, bảng nhóm cột, bảng quần thể/giai đoạn/độ phủ; góp ý nội dung Subject, License, Collection method; kiểm tra tài liệu tham khảo.
-- **Đã dùng / sửa thế nào:** Dùng khung và code gợi ý, tự chạy lại và đối chiếu số liệu với dữ liệu; tự chọn và viết lại các kết luận; sửa số lô 1.338 → 1.339 sau khi kiểm tra REC_ID.
+- **Hỏi gì:** Dựng khung notebook 3.1; code đọc và kiểm tra dữ liệu; góp ý, kiểm tra nội dung và tài liệu tham khảo.
+- **Đã dùng / sửa thế nào:** Dùng khung và code gợi ý; tự chạy lại, đối chiếu số liệu; tự chọn và viết lại các kết luận.
 
 ## 02–07/11/2026 — Khảo sát categorical columns và chuẩn hóa nhãn
 
@@ -107,9 +107,9 @@
 ## 22/11/2026 — Sửa notebook 01 theo review
 
 - **Người dùng:** Ngọc Hoàng
-- **Công cụ:** Claude (review đối chiếu đề, Notion, lab), Claude Code (thực hiện)
-- **Hỏi gì:** Rà notebook 01 theo đề và checklist Notion; sửa lỗi số liệu, bỏ nội dung lặp, bổ sung đường xu hướng scatter, thống nhất hình thức.
-- **Đã dùng / sửa thế nào:** Claude Code sửa lỗi sự thật, bỏ nội dung lặp, thêm đường xu hướng scatter và sửa các con số trong nhận xét cho khớp output; câu chữ nhận xét của thành viên giữ nguyên. Đổi imputer cột phân loại ở 03_ml_question.ipynb sang "unknown" cho khớp kế hoạch EDA. Ngọc Hoàng duyệt bảng thay đổi trước khi push.
+- **Công cụ:** Claude, Claude Code
+- **Hỏi gì:** Review notebook 01 theo đề và checklist; sửa lỗi và chỉnh hình thức.
+- **Đã dùng / sửa thế nào:** Claude Code sửa lỗi số liệu, bỏ nội dung lặp, thêm đường xu hướng scatter, đổi imputer ở notebook 03; câu chữ nhận xét của thành viên giữ nguyên. Tự duyệt thay đổi trước khi push.
 
 ## Tuần 2–3 — Q6 — Đối chiếu mean và median z-score
 
@@ -118,26 +118,26 @@
 - **Hỏi gì:** Hãy giữ nguyên mẫu và tham số z-score, thay mean bằng median khi tổng hợp theo châu lục, rồi tính lại spread và thứ hạng. Lập bảng so sánh hai cách, chỉ rõ thuộc tính đổi hạng và các trường hợp đồng hạng cho tôi. Kiểm tra median điểm gốc của ba thuộc tính sát trần để xác định vì sao spread median bằng 0, khác với phép chỉ bỏ ba cột.
 - **Đã dùng / sửa thế nào:** Bổ sung bảng đối chiếu spread, hạng và thay đổi hạng giữa mean và median z-score. Dùng cùng mẫu và cùng tham số chuẩn hóa để so sánh; kiểm tra median điểm gốc của ba thuộc tính sát trần và xác định phép bỏ cột không làm thay đổi spread của sáu thuộc tính còn lại.
 
-## 24/11/2026 — Q1 — Viết nhận xét kết quả
+## 24/11/2026 — Q1 — Góp ý nhận xét kết quả
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Góp ý bản nháp các ô nhận xét của `02_analysis_q1.ipynb`: so sánh thô và có kiểm soát châu lục, CI bootstrap và Cohen's d, trả lời Q1, ý nghĩa thực tế, điều bất ngờ, hạn chế.
-- **Đã dùng / sửa thế nào:** Tự viết nhận xét từ bảng và biểu đồ đã lưu; dùng góp ý về cách diễn đạt (tách "không đủ bằng chứng" khỏi "không khác", không đọc ước lượng sau kiểm soát là "natural vẫn cao hơn"). Mọi con số được đối chiếu lại với output notebook.
+- **Hỏi gì:** Review, góp ý bản nháp nhận xét Q1.
+- **Đã dùng / sửa thế nào:** Tự viết nhận xét, tự quyết định nội dung và đối chiếu số liệu với output.
 
-## 24/11/2026 — Q2 — Viết nhận xét mô hình ML
+## 24/11/2026 — Q2 — Góp ý nhận xét mô hình ML
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Góp ý bản nháp các ô nhận xét của `03_ml_question.ipynb`: bảng rò rỉ theo mốc T, lý do chọn metric, kết quả tinh chỉnh trên CV, kết quả test so với baseline, phân tích lỗi và permutation importance.
-- **Đã dùng / sửa thế nào:** Tự viết nhận xét từ output; dùng góp ý để tách kết luận với giả thuyết chưa kiểm chứng và nêu rõ khi CI chứa 0. Lựa chọn mô hình vẫn chỉ dựa trên CV, không đổi theo kết quả test.
+- **Hỏi gì:** Review, góp ý bản nháp nhận xét Q2.
+- **Đã dùng / sửa thế nào:** Tự viết nhận xét, tự quyết định nội dung; lựa chọn mô hình chỉ dựa trên CV.
 
 ## 24/11/2026 — Rà soát nhận xét Q1, Q2
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude
-- **Hỏi gì:** Rà toàn bộ nhận xét Q1, Q2: kiểm tra các con số so với output và tìm chỗ lập luận chưa nhất quán.
-- **Đã dùng / sửa thế nào:** Nhận được danh sách lỗi nội dung (REC_ID cần xếp vào rò rỉ target, lý giải sai vì sao CI sau kiểm soát rộng hơn ở Q1) và các chỉnh câu chữ nhỏ. Tự xem lại từng điểm trước khi sửa; ý "sơ chế khô tiết kiệm nước" bị bỏ vì chưa có nguồn trích dẫn.
+- **Hỏi gì:** Kiểm tra số liệu và tính nhất quán của nhận xét Q1, Q2.
+- **Đã dùng / sửa thế nào:** Tự xem lại từng điểm được chỉ ra rồi quyết định sửa.
 
 ## 25/11/2026 — Q5 — Trực quan hóa Spearman và CI 95%
 
@@ -150,8 +150,8 @@
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude Code
-- **Hỏi gì:** Thiết kế lại phần đầu của `01_collection_exploration.ipynb`, `02_analysis_q1.ipynb` và `03_ml_question.ipynb` theo một khuôn chung: thông tin trường/môn và bảng phân công (notebook 01); người phụ trách, loại câu hỏi, tiêu chí, cột dữ liệu sử dụng và câu hỏi nghiên cứu (Q1, Q2).
-- **Đã dùng / sửa thế nào:** Dùng khung HTML/CSS do Claude Code đề xuất; tự điền và kiểm tra nội dung câu hỏi, tiêu chí, cột dữ liệu theo `docs/questions.md`; chạy lại Restart & Run All để kiểm tra notebook hiển thị đúng trước khi push.
+- **Hỏi gì:** Dựng khung HTML/CSS cho phần đầu notebook 01, Q1, Q2.
+- **Đã dùng / sửa thế nào:** Dùng khung đề xuất; tự điền, kiểm tra nội dung và chạy lại notebook.
 
 ## 27/11/2026 — Q3 — Nhận xét kịch bản D6 (c) và cập nhật Results
 
@@ -159,3 +159,10 @@
 - **Công cụ:** Claude Code
 - **Hỏi gì:** Đề xuất ô nhận xét sau forest plot của `02_analysis_q3.ipynb` (đọc dòng 5 bảng D6, ranh giới 12%), gợi ý ranh giới 12% vào "Kiểm tra độ bền (D6)", sửa quy ước chia khoảng right=False ở "Lý giải điểm đáng chú ý" và ở "Hạn chế" cho khớp kết quả (c).
 - **Đã dùng / sửa thế nào:** Claude Code đề xuât các số (283 lô đúng 12%, 735 / 323 lô, +0,34 điểm, CI 95% [0,17; 0,66], median 75,00 / 74,66) lấy từ output bảng D6 và được kiểm tra lại bằng một phép tính riêng ngoài notebook. Ý (3) phần lý giải chỉ kết luận điều mà dòng 5 cho thấy (cách xếp lô 12% không giải thích được việc nhóm `<10%` cao hơn); hai nguyên nhân còn lại vẫn ghi là giả thuyết. Chạy lại Restart & Run All trên kernel `coffee`, mọi ô `# TEST` đều đạt.
+
+## 29/11/2026 — Reflection và thiết kế notebook Q3–Q6
+
+- **Người dùng:** Ngọc Hoàng
+- **Công cụ:** Claude Code
+- **Hỏi gì:** Thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
+- **Đã dùng / sửa thế nào:** Claude Code đổi định dạng Q3–Q6; tự đọc lại và quyết định nội dung giữ lại.

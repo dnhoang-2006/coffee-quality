@@ -1,9 +1,3 @@
-"""Conservative label normalization and rare-category grouping for CQI data.
-
-Missing values stay missing. Literal labels such as ``None`` and ``Other``
-remain labels; deciding their meaning is a separate cleaning decision.
-"""
-
 from numbers import Integral
 
 import pandas as pd
