@@ -16,16 +16,24 @@
 
 ## 05/11/2026 — Relationships
 
-- Công cụ Codex hỗ trợ triển khai các cell Relationships theo câu trả lời của Thịnh, kiểm tra số đếm trên CSV và ghi báo cáo kiểm chứng.
-- Các kết quả được kiểm tra bằng lượt chạy tuần tự 41 cell. Thành viên cần tự chạy lại trên kernel `coffee` và tự viết nhận xét dựa trên output.
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Triển khai các cell Relationships theo câu trả lời của Thịnh, kiểm tra số đếm trên CSV và ghi báo cáo kiểm chứng.
+- **Đã dùng / sửa thế nào:** Các kết quả được kiểm tra bằng lượt chạy tuần tự 41 cell. Thành viên cần tự chạy lại trên kernel `coffee` và tự viết nhận xét dựa trên output.
 
 ## 06/11/2026 — Nhận xét EDA
 
-- Đã đối chiếu số đếm, mẫu số và hệ số với bảng, biểu đồ và dữ liệu nguồn. Thành viên rà lại và giải thích các nhận xét trước khi nộp.
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Đọc output notebook đã lưu và viết nháp nhận xét cho Categorical columns và Relationships.
+- **Đã dùng / sửa thế nào:** Codex viết nháp nhận xét. Đã đối chiếu số đếm, mẫu số và hệ số với bảng, biểu đồ và dữ liệu nguồn. Thành viên rà lại và giải thích các nhận xét trước khi nộp.
 
 ## 08/11/2026 — Summary EDA
 
-- Nội dung tách số liệu quan sát, cách xử lý dự kiến và hướng phân tích. Thành viên rà lại mẫu số, cách diễn giải và các quyết định tiền xử lý trước khi nộp.
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Soạn bản nháp Summary EDA từ bảng và biểu đồ đã lưu.
+- **Đã dùng / sửa thế nào:** Codex soạn bản nháp. Nội dung tách số liệu quan sát, cách xử lý dự kiến và hướng phân tích. Thành viên rà lại mẫu số, cách diễn giải và các quyết định tiền xử lý trước khi nộp.
 
 ## 09/11/2026 — Q5 — Ánh xạ quốc gia và kiểm tra phép nối
 
@@ -150,19 +158,47 @@
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude Code
-- **Hỏi gì:** Dựng khung HTML/CSS cho phần đầu notebook 01, Q1, Q2.
-- **Đã dùng / sửa thế nào:** Dùng khung đề xuất; tự điền, kiểm tra nội dung và chạy lại notebook.
+- **Hỏi gì:** Thiết kế lại phần đầu của `01_collection_exploration.ipynb`, `02_analysis_q1.ipynb` và `03_ml_question.ipynb` theo một khuôn chung: thông tin trường/môn và bảng phân công (notebook 01); người phụ trách, loại câu hỏi, tiêu chí, cột dữ liệu sử dụng và câu hỏi nghiên cứu (Q1, Q2).
+- **Đã dùng / sửa thế nào:** Dùng khung HTML/CSS do Claude Code đề xuất; tự điền và kiểm tra nội dung câu hỏi, tiêu chí, cột dữ liệu theo `docs/questions.md`; chạy lại Restart & Run All để kiểm tra notebook hiển thị đúng trước khi push.
+
+## 26/11/2026 — Q5–Q6 — Kiểm tra nguồn dữ liệu và căn cứ phương pháp
+
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Hãy kiểm tra nguồn dataset CQI, bộ lọc và đơn vị FAOSTAT, cùng file gốc dùng đối chiếu địa danh `China` trong Q5–Q6. Đối chiếu Spearman, bootstrap percentile và `ddof=1` với tài liệu chính thức có nội dung hỗ trợ trực tiếp. Phân biệt nguồn dữ liệu, tài liệu phương pháp và các hàm nhóm tự triển khai; giữ nguyên code và số liệu phân tích cho tôi.
+- **Đã dùng / sửa thế nào:** Bổ sung liên kết dataset Kaggle, README FAOSTAT và file `arabica_data_cleaned.csv` dùng đối chiếu địa danh. Thêm tài liệu SciPy về Spearman, bootstrap percentile và pandas về độ lệch chuẩn mẫu. Ghi rõ CI dùng các hàm trong `src/stats.py`; chỉ cập nhật Markdown của Q5–Q6, kiểm tra cấu trúc notebook hợp lệ và giữ nguyên code cùng output đã lưu.
 
 ## 27/11/2026 — Q3 — Nhận xét kịch bản D6 (c) và cập nhật Results
 
 - **Người dùng:** Đức Thịnh
 - **Công cụ:** Claude Code
-- **Hỏi gì:** Đề xuất ô nhận xét sau forest plot của `02_analysis_q3.ipynb` (đọc dòng 5 bảng D6, ranh giới 12%), gợi ý ranh giới 12% vào "Kiểm tra độ bền (D6)", sửa quy ước chia khoảng right=False ở "Lý giải điểm đáng chú ý" và ở "Hạn chế" cho khớp kết quả (c).
-- **Đã dùng / sửa thế nào:** Claude Code đề xuât các số (283 lô đúng 12%, 735 / 323 lô, +0,34 điểm, CI 95% [0,17; 0,66], median 75,00 / 74,66) lấy từ output bảng D6 và được kiểm tra lại bằng một phép tính riêng ngoài notebook. Ý (3) phần lý giải chỉ kết luận điều mà dòng 5 cho thấy (cách xếp lô 12% không giải thích được việc nhóm `<10%` cao hơn); hai nguyên nhân còn lại vẫn ghi là giả thuyết. Chạy lại Restart & Run All trên kernel `coffee`, mọi ô `# TEST` đều đạt.
+- **Hỏi gì:** Viết nháp ô nhận xét sau forest plot của `02_analysis_q3.ipynb` (đọc dòng 5 bảng D6, ranh giới 12%), thêm ý (c) vào "Kiểm tra độ bền (D6)", sửa ý (3) ở "Lý giải điểm đáng chú ý" và ý (3) ở "Hạn chế" cho khớp kết quả (c).
+- **Đã dùng / sửa thế nào:** Claude Code viết nháp cả bốn đoạn trên; không sửa ô code nào. Sau review PR #18, Đức Thịnh sửa lại một số câu. Các số (283 lô đúng 12%, 735 / 323 lô, +0,34 điểm, CI 95% [0,17; 0,66], median 75,00 / 74,66) lấy từ output bảng D6 và được kiểm tra lại bằng một phép tính riêng ngoài notebook. Ý (3) phần lý giải chỉ kết luận điều mà dòng 5 cho thấy (cách xếp lô 12% không giải thích được việc nhóm `<10%` cao hơn); hai nguyên nhân còn lại vẫn ghi là giả thuyết. Chạy lại Restart & Run All trên kernel `coffee`, mọi ô `# TEST` đều đạt.
 
-## 29/11/2026 — Reflection và thiết kế notebook Q3–Q6
+## 27/11/2026 — Notebook 04, style hình và hình cho slide Q3, Q4
+
+- **Người dùng:** Đức Thịnh
+- **Công cụ:** Claude Code
+- **Hỏi gì:** Tạo `src/plot_style.py` theo cấu hình nhóm đã chốt; dựng `04_summary.ipynb` (Key findings, Limitations, Future work, khung Individual reflection); xuất hình forest plot D6 (Q3) và biểu đồ trước–sau kiểm soát (Q4) cho slide.
+- **Đã dùng / sửa thế nào:** Claude Code viết nháp toàn bộ chữ của Key findings, Limitations, Future work và chọn insight bất ngờ nhất (Q1); sau review PR #19, Đức Thịnh sửa lại một số câu. Mọi con số được chép từ output đã lưu của các notebook 02, 03 trên `main` (Q2 lấy từ bảng test 24/11), và ô `# TEST` kiểm tra mỗi ước lượng nằm trong CI. Phần reflection chỉ có khung trống, không viết hộ ai. Hình slide được tính lại bằng cùng code và seed như notebook, có `assert` đối chiếu với bảng D6 và bảng độ dốc. Chạy Restart & Run All trên kernel `coffee`.
+
+## 27–28/11/2026 — Review PR #18, #19, #20
+
+- **Người dùng:** Ngọc Hoàng
+- **Công cụ:** Claude
+- **Hỏi gì:** Đối chiếu ba PR (Q3/Q4, notebook 04, Q6) với đề, phân công Notion và các lab; liệt kê lỗi và soạn nội dung review để dán vào từng PR.
+- **Đã dùng / sửa thế nào:** Dùng danh sách lỗi Claude tìm được làm nội dung review; tự xem lại từng điểm trên notebook trước khi gửi. Các thành viên tự sửa notebook của mình theo review.
+
+## 28/11/2026 — Slide Q1, Q2 và bìa
+
+- **Người dùng:** Ngọc Hoàng
+- **Công cụ:** Claude (Canva connector)
+- **Hỏi gì:** Sửa slide bìa và slide dữ liệu; hướng dẫn xuất hình từ `02_analysis_q1.ipynb` và `03_ml_question.ipynb`; dựng bố cục và soạn chữ cho 5 slide Q1, Q2.
+- **Đã dùng / sửa thế nào:** Tự xuất hình từ notebook (Claude hướng dẫn cách chỉnh cỡ chữ, chú giải) và kéo vào slide. Chữ trên slide do Claude soạn từ output đã lưu; tự kiểm tra từng con số với notebook và duyệt từng trang trước khi lưu.
+
+## 29/11/2026 — README Key findings và hoàn thiện LLM_USAGE
 
 - **Người dùng:** Ngọc Hoàng
 - **Công cụ:** Claude Code
-- **Hỏi gì:** Thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
-- **Đã dùng / sửa thế nào:** Claude Code đổi định dạng Q3–Q6; tự đọc lại và quyết định nội dung giữ lại.
+- **Hỏi gì:** Rà toàn bộ repo theo đề trước khi nộp; điền mục Key findings của README từ notebook 04; khôi phục các mục LLM_USAGE bị mất khi merge.
+- **Đã dùng / sửa thế nào:** Claude Code viết nháp 5 ý Key findings trong README, số liệu chép từ notebook 04 và các notebook 02, 03; tự đối chiếu lại trước khi merge PR #21. Khôi phục từ lịch sử git mục 26/11 của Tùng Hiếu và mục notebook 04 của Đức Thịnh (mất khi merge), phục hồi câu mô tả Codex viết nháp ở mục 06/11 và 08/11, và thống nhất các mục 05–08/11 theo khuôn bốn dòng.
