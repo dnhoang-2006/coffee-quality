@@ -73,7 +73,13 @@ Trang Kaggle của dataset có 7 notebook công khai. Phân tích chi tiết t�
 | Q6 | Tùng Hiếu | Hồ sơ hương vị 4 châu lục; xếp hạng có bền khi bỏ 3 cột trần điểm? | D2, D3, D6 |
 
 ## Key findings
-*(Cập nhật sau)*
+Bảng ước lượng, biểu đồ tổng hợp, Limitations và Future work: `notebooks/04_summary.ipynb`. Mọi CI là CI 95% bootstrap; đơn vị là điểm `total_9` (thang 0–90). "CI chứa 0" nghĩa là chưa đủ bằng chứng, không có nghĩa là hai nhóm bằng nhau.
+
+1. **Chênh lệch sơ chế khô − ướt đổi chiều theo châu lục** *(Q1, insight bất ngờ nhất)*. Toàn mẫu, natural chỉ cao hơn washed **+0,25** [0,07; 0,50]. Ở Africa natural cao hơn **+1,55** [0,66; 2,51], còn ở South America lại thấp hơn **−0,59** [−0,98; −0,33]. Sau khi kiểm soát châu lục còn +0,20 [−0,26; 0,52].
+2. **Độ ẩm 10–12% và không có lỗi hạt loại 1 đi kèm điểm cao hơn khoảng 0,34** *(Q3)*: **+0,345** [0,16; 0,585], giữ nguyên khi đổi ngưỡng outlier và khi tính cả lô đúng 12%; yếu đi khi giữ 252 lô `Moisture = 0` (+0,17 [−0,005; 0,34]). Hiệu ứng nhỏ (Cohen's d = 0,12).
+3. **"Chất lượng tăng theo năm" phần lớn do thay đổi quốc gia gửi mẫu** *(Q4)*. Giai đoạn 2012–2017: **+0,083 điểm/năm** [0,007; 0,131]; sau khi trừ median từng quốc gia còn **+0,033** [−0,010; 0,091].
+4. **Châu lục tạo khác biệt về hồ sơ hương vị, quy mô sản xuất quốc gia thì chưa** *(Q6, Q5)*. `Aftertaste` chênh lớn nhất giữa 4 châu lục (spread 0,885 độ lệch chuẩn), nhưng `Aroma` dẫn đầu khi dùng median. Nhóm nước sản xuất nhỏ − lớn: −0,16 [−1,33; 0,58]; Spearman 0,23 [−0,23; 0,59].
+5. **Thông tin có trước cupping gần như không giúp dự đoán điểm** *(Q2, ML)*. Ridge sai trung bình **1,324 điểm** trên 269 lô test, so với 1,355 của baseline mean (chênh −0,031 [−0,106; 0,040]); baseline median 1,257. Nhà nhập khẩu vẫn cần cupping mọi lô.
 
 ## Tài liệu nộp kèm
 - `slides.pdf`: slide thuyết trình
