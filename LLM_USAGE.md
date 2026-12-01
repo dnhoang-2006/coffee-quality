@@ -202,3 +202,10 @@
 - **Công cụ:** Claude Code
 - **Hỏi gì:** Rà toàn bộ repo theo đề trước khi nộp; điền mục Key findings của README từ notebook 04; khôi phục các mục LLM_USAGE bị mất khi merge.
 - **Đã dùng / sửa thế nào:** Claude Code viết nháp 5 ý Key findings trong README, số liệu chép từ notebook 04 và các notebook 02, 03; tự đối chiếu lại trước khi merge PR #21. Khôi phục từ lịch sử git mục 26/11 của Tùng Hiếu và mục notebook 04 của Đức Thịnh (mất khi merge), phục hồi câu mô tả Codex viết nháp ở mục 06/11 và 08/11, và thống nhất các mục 05–08/11 theo khuôn bốn dòng.
+
+## 29/11/2026 — Reflection và thiết kế notebook Q3–Q6
+
+- **Người dùng:** Ngọc Hoàng
+- **Công cụ:** Claude Code
+- **Hỏi gì:** Viết phần reflection cá nhân từ các ý tự nêu; thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
+- **Đã dùng / sửa thế nào:** Claude Code diễn đạt reflection thành đoạn văn và bổ sung một số ý (ví dụ `Moisture = 0`, tiêu chí của một câu hỏi tốt); đổi định dạng Q3–Q6, không sửa ô code; tự đọc lại và quyết định nội dung giữ lại.

@@ -2,8 +2,6 @@
 
 **Ngày họp:** 08/11/2026
 
-> Các con số trong biên bản này là số sơ bộ tại ngày họp (ví dụ cỡ train/test của Q2, số lô mỗi năm ở Q4). Số cuối cùng nằm trong các notebook `02_*`, `03_ml_question.ipynb` và `04_summary.ipynb`.
-
 **Phạm vi chung cho cả 6 câu:** chỉ phân tích Arabica; bỏ bản ghi giữ chỗ `REC_ID = 1310`; coi `Moisture = 0` là giá trị thiếu; `total_9` = tổng 9 thuộc tính cảm quan; ngày chấm ≈ `Expiration − 1 năm`.
 
 **Các quyết định chung khác:**
