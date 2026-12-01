@@ -209,3 +209,17 @@
 - **Công cụ:** Claude Code
 - **Hỏi gì:** Viết phần reflection cá nhân từ các ý tự nêu; thiết kế lại phần đầu và tiêu đề Q3–Q6 cho đồng bộ, giữ nguyên nội dung.
 - **Đã dùng / sửa thế nào:** Claude Code diễn đạt reflection thành đoạn văn và bổ sung một số ý (ví dụ `Moisture = 0`, tiêu chí của một câu hỏi tốt); đổi định dạng Q3–Q6, không sửa ô code; tự đọc lại và quyết định nội dung giữ lại.
+
+## 30/11/2026 — Kiểm tra tái lập và ghi báo cáo
+
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Clone main vào thư mục mới, chạy tám notebook theo thứ tự README bằng môi trường coffee_check và ghi ngày, máy/OS, OK/FAIL, lỗi cùng người cần sửa vào docs/repro_check.md. Đối chiếu kết quả chạy lại với output đã lưu.
+- **Đã dùng / sửa thế nào:** Codex thực thi tám notebook, ghi nhận 169 cell chạy qua và 121 bảng HTML khớp bản lưu, sau đó rút gọn báo cáo theo mẫu nhóm. Lượt chạy dùng CSV có sẵn theo xác nhận của người dùng; ba CSV CQI được đối chiếu MD5 với bản người dùng tải mới từ Kaggle. Ghi nhận resource_tracker KeyError của joblib khi dọn file tạm; chạy lại riêng notebook ML bằng nbconvert trả mã 0. Không sửa code, bỏ assert hoặc cài thêm package để chạy qua.
+
+## 01/12/2026 — Sửa Q5–Q6 và báo cáo tái lập theo review
+
+- **Người dùng:** Tùng Hiếu.
+- **Công cụ:** Codex
+- **Hỏi gì:** Đồng bộ main đã merge PR final-polish, bổ sung commit kiểm tra, quy trình thực hiện và bảng đối chiếu sáu số liệu chính trong báo cáo tái lập. Thống nhất kernel coffee của Q5–Q6, chạy lại và lưu output trong repo, sửa lỗi chính tả Q5.
+- **Đã dùng / sửa thế nào:** Merge main vào slides-repo; sửa chính tả “Điều thầy cho thấy” thành “Điều này cho thấy” và chọn metadata Python (coffee) cho hai notebook. Dùng nbconvert để kiểm tra lại theo README, lưu log riêng và cập nhật báo cáo từ kết quả thực thi.
